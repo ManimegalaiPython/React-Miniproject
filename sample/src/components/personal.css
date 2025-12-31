@@ -1,0 +1,15 @@
+.bio{
+    width:30px;
+    padding:20px;
+    border-radius: 5px;
+    text-align: center;
+
+}
+.bio h2{
+    color:blue
+}
+
+.bio-text{
+    color:gold;
+    font-size: 20px;
+}
